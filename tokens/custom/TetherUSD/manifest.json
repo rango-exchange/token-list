@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Tether USD",
+    "symbol": "USDT",
+    "address": "0xF6749187d9E7dD12dEd8f3AE2a3EC4C923612d44",
+    "chainId": 137,
+    "decimals": 6
+  },
+  {
+    "name": "Tether USD",
+    "symbol": "USDT",
+    "address": "0x3Dd02426799e4A4B925E9b5e00FE2822a16b5EE7",
+    "chainId": 137,
+    "decimals": 6
+  }
+]
